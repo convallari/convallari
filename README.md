@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I'm **Xiaoyu Zhang (张晓宇)**, a postgraduate student in Information Management and Information Systems at **Fudan University**, based in Shanghai. I build AI applications and interactive systems, and I'm **currently open to internship opportunities**.
+I'm **Xiaoyu Zhang (张晓宇)**, a postgraduate student in **Library and Information Science** (data analytics and evaluation track) at **Fudan University**, based in Shanghai. I hold a bachelor's degree in Information Management and Information Systems from **Donghua University**. I build AI applications and interactive systems, and I'm **currently open to internship opportunities**.
 
 - 🎓 Studying how information systems, data engineering and AI come together in real products.
 - 🧭 Interested in AI application design, interactive storytelling and data-driven decision making.
